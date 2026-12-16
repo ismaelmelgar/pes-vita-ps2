@@ -1,5 +1,7 @@
 # Reutilización del port `pes6-vita` para PES 5 (PS2)
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 [English](../PES5.md)
 
 **Fecha:** 2026-12-04 · **Alcance:** análisis estático y de compilación en host (Mac); no se modifica el repositorio ni se ejecuta PES 5 en PCSX2 ni en Vita.

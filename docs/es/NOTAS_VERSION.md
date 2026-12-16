@@ -1,5 +1,7 @@
 # Notas de la versión 1.0 de pes-vita-ps2
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 [English](../RELEASE_NOTES.md) · [Instalación](INSTALAR.md)
 
 La primera versión: PES6 (PAL, SLES-54362) jugable en una PS Vita real, desde la pantalla de título hasta el final de

@@ -1,5 +1,7 @@
 # How PES6 reads the controller (2026-12-04)
 
+> **Still a work in progress.** In the next few days we'll release the PC port of PES6, **now working with its SecuROM protection**, a converter from PS2 patches to PC, and the improvements from the PC PES5 fork ported to the Vita.
+
 [Español](es/CONTROLES.md)
 
 Source: our own disassembly of code in save states 01 and 04 (`eeMemory.bin`), tracing with the R5900 interpreter and `tools/pad_probe.py`. EE addresses. “Verified” = observed in the interpreter with save states; “assumed” = inferred or not executed.

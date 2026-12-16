@@ -1,5 +1,7 @@
 # Importing your old PES6 saves
 
+> **Still a work in progress.** In the next few days we'll release the PC port of PES6, **now working with its SecuROM protection**, a converter from PS2 patches to PC, and the improvements from the PC PES5 fork ported to the Vita.
+
 [Español](es/IMPORTAR_PARTIDAS.md)
 
 The menus app (`pes6boot`) stores each PS2 memory card slot as a folder on the Vita: `ux0:data/pes6vita/mc0/` (slot 1).

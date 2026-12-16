@@ -1,5 +1,7 @@
 # pes-vita-ps2
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 [English](README.md)
 
 **Pro Evolution Soccer 6 y Pro Evolution Soccer 5 (PS2) funcionando de forma nativa en la PS Vita.** No es un emulador:

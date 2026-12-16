@@ -1,5 +1,7 @@
 # Installing PES5 on PS Vita
 
+> **Still a work in progress.** In the next few days we'll release the PC port of PES6, **now working with its SecuROM protection**, a converter from PS2 patches to PC, and the improvements from the PC PES5 fork ported to the Vita.
+
 **Status:** both apps have been tested on the console (five sessions, 2026-12-07 to 12-10): menus, Master League and matches run, below full speed and with hitches (black fades, occasional freezes).
 
 Spanish version: [docs/es/INSTALAR_VITA.md](es/INSTALAR_VITA.md).

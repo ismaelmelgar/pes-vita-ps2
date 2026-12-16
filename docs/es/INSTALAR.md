@@ -1,5 +1,7 @@
 # Instalar pes6-vita 1.0
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 [English](../INSTALL.md) · [Notas de la versión](NOTAS_VERSION.md)
 
 pes6-vita ejecuta de forma nativa en la PS Vita la versión de PS2 de Pro Evolution Soccer 6. El proyecto **no

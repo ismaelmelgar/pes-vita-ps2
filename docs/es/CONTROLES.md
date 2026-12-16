@@ -1,5 +1,7 @@
 # Cómo lee PES6 el mando (2026-12-04)
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 [English](../CONTROLS.md)
 
 Fuente: desensamblado propio del código en los guardados 01 y 04 (`eeMemory.bin`), traza con el intérprete R5900 y `tools/pad_probe.py`. Direcciones del EE. "Comprobado" = visto en el intérprete con guardados; "supuesto" = deducido o no ejecutado.

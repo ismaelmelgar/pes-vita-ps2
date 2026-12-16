@@ -1,5 +1,7 @@
 # References from other ports and recompilations (2026-12-04)
 
+> **Still a work in progress.** In the next few days we'll release the PC port of PES6, **now working with its SecuROM protection**, a converter from PS2 patches to PC, and the improvements from the PC PES5 fork ported to the Vita.
+
 [Español](es/REFERENCIAS.md)
 
 Research into public sources. **Verified** = read in the repository (cloned in `research/ports/`, which Git ignores).

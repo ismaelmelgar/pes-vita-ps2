@@ -1,5 +1,7 @@
 # Reusing the `pes6-vita` port for PES 5 (PS2)
 
+> **Still a work in progress.** In the next few days we'll release the PC port of PES6, **now working with its SecuROM protection**, a converter from PS2 patches to PC, and the improvements from the PC PES5 fork ported to the Vita.
+
 [Español](es/PES5.md)
 
 **Date:** 2026-12-04 · **Scope:** static and build analysis on the host (Mac); the repository is not modified and PES 5 is not run in PCSX2 or on Vita.

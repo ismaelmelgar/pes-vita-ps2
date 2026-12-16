@@ -1,5 +1,7 @@
 # Referencias de otros ports y recompilaciones (2026-12-04)
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 [English](../REFERENCES.md)
 
 Investigación de fuentes públicas. **Comprobado** = leído en el repositorio (clonados en `research/ports/`, que Git ignora).

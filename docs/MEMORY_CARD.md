@@ -1,5 +1,7 @@
 # Memory card (menus app)
 
+> **Still a work in progress.** In the next few days we'll release the PC port of PES6, **now working with its SecuROM protection**, a converter from PS2 patches to PC, and the improvements from the PC PES5 fork ported to the Vita.
+
 Spanish version: [`es/TARJETA.md`](es/TARJETA.md).
 
 The menus app (`vita/boot`, `tools/boot.py` on the Mac) no longer skips the memory card. `runtime/card.c` answers the game's

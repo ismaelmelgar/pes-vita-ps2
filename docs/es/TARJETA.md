@@ -1,5 +1,7 @@
 # Tarjeta de memoria (app de los menús)
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 Versión en inglés: [`../MEMORY_CARD.md`](../MEMORY_CARD.md), con la tabla completa de llamadas.
 
 La app de los menús (`vita/boot`, y `tools/boot.py` en el Mac) ya no se salta la tarjeta. `runtime/card.c` responde a las

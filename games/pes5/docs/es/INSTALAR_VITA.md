@@ -1,5 +1,7 @@
 # Instalación de PES5 en PS Vita
 
+> **Seguimos trabajando en ello.** En los próximos días publicaremos el port de PES6 de PC, **que ya funciona con su protección SecuROM**, un conversor de parches de PS2 a PC y las mejoras del fork de PES5 de PC portado a la Vita.
+
 **Estado:** las dos aplicaciones se han probado en la consola (cinco sesiones, del 7 al 10-12-2026): menús, Liga Máster y partidos funcionan, por debajo de la velocidad completa y con tirones (fundidos en negro, alguna congelación).
 
 Versión en inglés: [docs/INSTALL_VITA.md](../INSTALL_VITA.md).
