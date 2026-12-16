@@ -1,0 +1,18 @@
+# Game data, BIOS, saves and generated code never go to Git
+ps2-rom/
+build/
+*.iso
+*.ps2
+*.vpk
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local only: work log, evaluation, save-state notes and notes about patched ISOs
+/docs/LOCAL_NOTES.md
+/docs/EVALUATION.md
+/docs/TODO.md
+/docs/SAVESTATES.md
+/docs/es/EVALUACION.md
+/docs/es/PENDIENTES.md
+/docs/es/ESTADOS.md

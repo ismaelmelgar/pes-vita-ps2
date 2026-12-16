@@ -1,0 +1,35 @@
+# Datos del juego: nunca se suben
+/disc
+/ps2-rom
+*.iso
+*.bin
+*.cue
+*.chd
+*.afs
+*.irx
+SLES_*
+SLUS_*
+SLPM_*
+
+# Clones de referencia, separados del código propio
+/research
+
+# Compilación
+/build
+*.elf
+*.velf
+*.self
+*.vpk
+
+__pycache__/
+.DS_Store
+
+# Your own LiveArea pictures (tools/livearea.py)
+/art
+/games/pes5/art
+
+# Local only: work log, Spanish status page and the Vita3K bench notes
+/TODO.md
+/docs/es/ESTADO.md
+/docs/VITA3K.md
+/docs/es/VITA3K.md

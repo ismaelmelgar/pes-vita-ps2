@@ -1,0 +1,955 @@
+{
+  "game": "pes5",
+  "title": "Pro Evolution Soccer 5 (PAL, SLES-535.44)",
+  "elf": "SLES_535.44",
+  "entry": "0x100008",
+  "recomp": {
+    "resident_lo": "0x100000",
+    "resident_hi": "0x345E60",
+    "overlay_base": "0x5D1000",
+    "match_ids": [
+      3,
+      13,
+      18,
+      32
+    ],
+    "default_boot_modules": "menu,match,enter,edit,result,ending,league_common,leaguecup,masterleague,training_challenge,training_situation,training_common",
+    "full_boot_modules": "menu,match,enter,edit,result,ending,league_common,leaguecup,masterleague,training_challenge,training_situation,training_common",
+    "overlay_regions": [
+      {
+        "base": "0x5D1000",
+        "end": "0x608F40",
+        "modules": [
+          "memorycard"
+        ]
+      },
+      {
+        "base": "0x7B7000",
+        "end": "0x815940",
+        "modules": [
+          "netlib"
+        ]
+      },
+      {
+        "base": "0x86A000",
+        "end": "0x8A64C0",
+        "modules": [
+          "select1",
+          "training_common",
+          "formation"
+        ]
+      },
+      {
+        "base": "0x8B1000",
+        "end": "0x8DEE40",
+        "modules": [
+          "enter",
+          "title",
+          "bootset",
+          "result",
+          "ending",
+          "training_free",
+          "mc_conv",
+          "training_challenge",
+          "training_situation"
+        ]
+      },
+      {
+        "base": "0x8E9800",
+        "end": "0xC7C640",
+        "modules": [
+          "game",
+          "league_common",
+          "select",
+          "defaultdataset",
+          "https"
+        ]
+      },
+      {
+        "base": "0xA90800",
+        "end": "0xB18C40",
+        "modules": [
+          "leaguecup",
+          "masterleague"
+        ]
+      },
+      {
+        "base": "0xB2C000",
+        "end": "0xBC19C0",
+        "modules": [
+          "edit",
+          "lobby"
+        ]
+      },
+      {
+        "base": "0xCE0800",
+        "end": "0xCF7B40",
+        "modules": [
+          "ime"
+        ]
+      }
+    ]
+  },
+  "start": {
+    "gp": "0x3B5670",
+    "stack": "0x1FF8000",
+    "stack_size": "0x8000",
+    "args": "0x3B1300",
+    "root_func": "0x100220",
+    "heap": "0x1D82000",
+    "heap_size": "0x3000",
+    "crt_init1": "0x10F718",
+    "crt_init2": "0x105620",
+    "main": "0x11FA10"
+  },
+  "kernel": {
+    "alarm_patch_addr": "0x10F580"
+  },
+  "boot_hooks": {
+    "sif_init_rpc": "0x108960",
+    "sif_bind_rpc": "0x109108",
+    "sif_call_rpc": "0x1092E8",
+    "sif_check_stat_rpc": "0x1094E8",
+    "sif_load_module": "0x10E378",
+    "sif_load_module_buffer": "0x10DD68",
+    "sif_reboot_iop": "0x10EAD0",
+    "sif_sync_iop": "0x1086E8",
+    "sif_rpc_other1": "0x1095C0",
+    "sif_rpc_other2": "0x109528",
+    "printf_stub": "0x108088",
+    "pad_get_state": "0x111FB0",
+    "pad_read": "0x111F38",
+    "delay_thread": "0x106418",
+    "module_load": "0x1FB210",
+    "step0_frame": "0x1536A0",
+    "video_boot_skip": "0x2C6DF0",
+    "kernel_word_write": "0x10FCD0",
+    "step2_draw": "0x1207E0",
+    "step3_send": "0x120A70",
+    "dma_release_buf": "0x138BC0",
+    "step1_scene": "0x179C00",
+    "step4_counters": "0x11FCD0"
+  },
+  "boot_entries": {
+    "crt_init1": "0x10F718",
+    "crt_init2": "0x105620",
+    "main": "0x11FA10",
+    "dma_job_thread": "0x144AC0",
+    "cri_thread1": "0x15EC90",
+    "cri_thread2": "0x15ED80",
+    "cri_thread3": "0x15EE88",
+    "cri_thread4": "0x15EF78",
+    "file_thread_read": "0x17F930",
+    "file_thread_decomp": "0x17F710",
+    "sdk_thread": "0x1060A0",
+    "video_arena_prep": "0x1B1CC0"
+  },
+  "globals": {
+    "scene": "0x4D4650",
+    "pad_init_flag": "0x3AF8B8",
+    "attract": "0x3AF8BC",
+    "pad_ready": "0x4D1040",
+    "sif_audio_client": "0x556FD0",
+    "adxt_tracks": "0x54EF00",
+    "vblank_cnt": "0x3AF8B0",
+    "frame_counter": "0x3BAE00",
+    "logic_off": "0x3BAE14",
+    "frame_vblanks": "0x4C1291",
+    "frame_skip": "0x4C1292",
+    "dma_wait_slots": "0x4C6600",
+    "dma_queue": "0x4C660C",
+    "dma_free": "0x4C66A8",
+    "dma_arena_list": "0x3BFED0",
+    "dma_arena": "0x3BFF00",
+    "file_queue": "0x4DD4A8",
+    "adxf_reg": "0x34B7D8",
+    "usb_kb_client": "0x3BED20",
+    "match_fps": "0x55CE24",
+    "attendance": "0x55CE04",
+    "lru_list": "0x4CE410",
+    "model_lists": "0x4D4670"
+  },
+  "sfx_banks": {
+    "sdt": [
+      8997,
+      8998,
+      8999,
+      9003
+    ],
+    "hd": [
+      9006,
+      9010
+    ],
+    "bd": [
+      [
+        9005,
+        "0x5400"
+      ],
+      [
+        9009,
+        "0x24600"
+      ]
+    ]
+  },
+  "stale_pose": {
+    "_doc": "Stale poses (pes6-vita 3df0d5a): the pose loop 0x27D550 (PES6 0x27AB50) records per iteration (s4, node s0) whether it posed its model: its two gates (beq a0, v1: skip; PES6 0x27ABEC, 0x27AD04) and 0x27D740 (posed; PES6 0x27AD50). After cull B the body 0x142870 and shadow 0x142270 draws (PES6 0x142ED0, 0x1428B0, byte-identical but for globals) skip a model not posed this frame (labels PES6 0x142FA0, 0x142980). frame_start (PES6 0x153E20) forgets the record.",
+    "gates": ["0x27D5D8", "0x27D6F4"],
+    "posed": "0x27D740",
+    "draws": ["0x142940", "0x142340"],
+    "frame_start": "0x1536A0"
+  },
+  "wide": {
+    "_doc": "Register and float bits that scale the game's 4:3 culls for 16:9: camera cull A (0x129F64, PES6 0x12A5B4) at 0.7 also keeps the players whose long floodlight shadows reach into the view and updates the pose of those peeking in at the edge (pes6-vita b0736de: reversed knees near the edges); model cull B (0x142698, PES6 0x142CD8) stays at 0.75.",
+    "0x129F64": [4, "0x3F333333"],
+    "0x142698": [2, "0x3F400000"]
+  },
+  "iop": {
+    "fake_server": "0xF0000",
+    "servers": {
+      "multitap": "0x80000900",
+      "pad0": "0x80000100",
+      "pad1": "0x80000101",
+      "cri_dtx": "0x90000200",
+      "audio": "0x770",
+      "mcserv": "0x80000400",
+      "alloc": "0x80000003",
+      "cd_init": "0x80000593",
+      "cd_ready1": "0x8000059A",
+      "cd_ready2": "0x8000059C",
+      "cd_search": "0x80000597",
+      "cd_read": "0x80000595"
+    }
+  },
+  "matched_live": {
+    "vblank_handler": "0x14A2B0",
+    "dma_handler": "0x1449C0",
+    "release_cb": "0x14A6F0",
+    "dma_wait_spin": "0x144430",
+    "dma_wait_spin_end": "0x1444F0",
+    "dma_wait_retry": "0x14449C",
+    "signal_sema": "0x1053C0",
+    "alloc_wait_spin": "0x138C40",
+    "alloc_wait_spin_pc": "0x138C68",
+    "dma_kick_next": "0x144BA0",
+    "file_service0": "0x17F280",
+    "file_wait1": "0x17F4D0",
+    "file_wait2": "0x17F530",
+    "file_queue_set_state": "0x17E600",
+    "file_queue_alloc": "0x17ED90",
+    "file_read_afs": "0x17FE30",
+    "crowd_draw": "0x180F00",
+    "lod_selector": "0x1A8840",
+    "lod_table_pc": "0x1A88D0",
+    "pause_22players": "0x8FB490",
+    "pause_models": "0x1A9070",
+    "pause_model_anims": "0x1AA030",
+    "pause_labels": [
+      "0x8FB4F0",
+      "0x1A9088",
+      "0x1AA048"
+    ],
+    "frame_limiter": "0x13DCD0",
+    "transition_steps": [
+      {
+        "label": "0xA1F5E8",
+        "reg": 18
+      },
+      {
+        "label": "0xA22B08",
+        "reg": 16
+      },
+      {
+        "label": "0xA22B68",
+        "reg": 16
+      },
+      {
+        "label": "0xA24AE8",
+        "reg": 16
+      },
+      {
+        "label": "0xA24B48",
+        "reg": 17
+      },
+      {
+        "label": "0xA2ABF8",
+        "reg": 16
+      },
+      {
+        "label": "0xA2AC54",
+        "reg": 18
+      }
+    ]
+  },
+  "natives": {
+    "_comment": "PES5 function -> PES6 native (vita/live/native*.c) with byte-identical code, found by tools/live.py signature matching",
+    "0x103C08": "0x103BB8",
+    "0x133B90": "0x134120",
+    "0x143A80": "0x1440E0",
+    "0x1442C0": "0x144920",
+    "0x1EE7F0": "0x1EEDA0",
+    "0x1EE8B0": "0x1EEE60",
+    "0x1C44F8": "0x1C48E8",
+    "0x103938": "0x1038E8"
+  },
+  "unmatched": [
+    "match_steps (PES6 0x591DC4 in vita/boot/draw.c; only for BOOT_TANDAS trace)",
+    "transition_50steps (PES6 0xBEA590 in game.ovl; match transition batching)",
+    "stadium_attendance (PES6 0x51FF48; optional publico=0 live override)",
+    "play_frames (PES6 0xCBCDF0 in game.ovl; diagnostic clock readout in mac.c only)",
+    "game_ovl_natives (PES6 0xBDB730, 0xBDB8B0, 0xC12FD0 and the resident natives whose code differs; optional Vita match optimizations)",
+    "split_game_temp (PES6 0x93FE50; optional dual-core draw split)"
+  ],
+  "natives_pes5": {
+    "_comment": "PES5-only natives in runtime/native_pes5.c (pes5boot): no PES6 twin",
+    "0x11CE30": "libm pow(double, double) in software doubles; the scene 5 load runs pow(x, 2.2) about 4,300 times in one frame"
+  },
+  "card_meters": {
+    "_comment": "memorycard overlay: the two card-usage meters compute (8192 - free_KB) / 8192; with the 64 MB card the width is negative (a diagonal line on the save screen). tools/boot.py loads card_capacity_kb() instead of 8192.0f, as pes6-vita 34e117b does at PES6 0x62D54C and 0x635704",
+    "0x5DEED8": "twin of PES6 0x62D54C",
+    "0x5E7450": "twin of PES6 0x635704"
+  },
+  "natives_step": {
+    "_comment": "PES5-only natives of the match step in runtime/native_step.c, both apps, with EE_FAST_FPU (BOOT_NATIVE_CHECK / LIVE_NATIVE_CHECK compare them with the translated code on the Mac)",
+    "0x186990": "the ball's segment against one goal collision quad (two Moller-Trumbore triangles, 0x12ABD0): 312 per step, a third of the fast-forward before a corner"
+  },
+  "natives_inline": {
+    "_comment": "tools/boot.py inline_natives (both apps, any FPU): the root runs as one function, its translated body with these translated callees inlined into it, so the same C and result; the calls go (the Vita stores and reloads the EE registers at each). BOOT_NATIVE_CHECK / LIVE_NATIVE_CHECK compare it with the translated root on the Mac (full RAM, scratchpad and registers, every 16th call)",
+    "0x131160": {
+      "inline": ["0x130F20", "0x12B8A0", "0x152720", "0x152950", "0x11CA78", "0x152630", "0x146610", "0x103DD0"],
+      "why": "per-bone pose interpolation of a model (quaternion slerp through the VU0 atan2 0x152720/atan 0x152950 and sin 0x152630, then the translation lerp 0x103DD0), from the pose loop 0x27D550: 9 % of the draw of states 01 and 09 on the Mac (sample)"
+    },
+    "0x130F60": {
+      "inline": "closure",
+      "why": "a model's animation step (time advance 0x118E08, events 0x12FDE0 and the pose interpolation 0x131160): called per player by 0x8FB5B0 and by the skeleton loop"
+    },
+    "0x1317B0": {
+      "inline": "closure",
+      "why": "a model's bone matrices (0x131CF0: local transforms 0x131820/0x12B580, parent chain 0x131D30 with the quaternion products 0x12B990/0x12B920/0x12B970): 4 % of the draw of state 09"
+    },
+    "0x131F70": {
+      "inline": "closure",
+      "why": "per-model body of the skeleton loop 0x17B920 (kept on core 0: the split never takes it with a keeper listed): 7 % of the draw of state 09"
+    },
+    "0x131600": {
+      "inline": "closure",
+      "why": "a player's pose blend and bone matrices from 0x8FB5B0 and 0x27D7A0 (0x12B120, 0x131980, then 0x1317B0)"
+    }
+  },
+  "swap_loops": {
+    "_comment": "qsort (libc) byte-swap loops: runtime/native_step.c native_swap_head swaps all but the last byte at once when both ranges are in RAM and do not overlap; the translated loop does the last byte, so the registers are its own. pes5live only (pes5boot times its interrupts by counted instructions), any FPU",
+    "0x1C5D68": {
+      "loops": 8,
+      "why": "0x1B67C0 sorts 7 records of 132 bytes (comparator 0x1B70A0) twice per call, byte by byte: the top translated function of the goal state on the Mac"
+    }
+  },
+  "natives_pes5_int": {
+    "_comment": "PES5-only integer natives in runtime/native_pes5.c (pes5boot), also with the exact FPU",
+    "0x14A5E0": "zlib 1.1.4 uncompress (64-bit uLong, game malloc): the scene loads inflate several MB in one frame; runtime/ee_inflate.c",
+    "0x12B9D0": "newlib _calloc_r on one heap: malloc then a word-by-word clear; zlib's allocations clear about 45 KB per uncompress"
+  },
+  "natives_ported": {
+    "_comment": "PES6 native -> PES5 twin whose code differs only in global addresses, gp offsets and callees (tools/native_map.py); live.py remaps the native's constants",
+    "_comment2": "0x208210 is ported by hand: its list moved (+18468 -> +18460) and has 160 entries instead of 205",
+    "_comment3": "0x1424e0 (native_logic.c, end of a part's VU1 packet): text rewrites its lui-relative offsets of 0x4FDD44-4C (decimal, so not remapped) and the masks of its NATIVE_LOGIC_CHECK",
+    "0x1493f0": {
+      "pes5": "0x148c70",
+      "abs": {
+        "0x50ad90": "0x4ce410"
+      },
+      "lui": {
+        "0x510000": "0x4d0000"
+      },
+      "gp": {},
+      "calls": {}
+    },
+    "0x140f40": {
+      "pes5": "0x140900",
+      "abs": {
+        "0x3fb060": "0x3be710",
+        "0x3fb0b8": "0x3be768",
+        "0x3fb0bc": "0x3be76c"
+      },
+      "lui": {
+        "0x400000": "0x3c0000",
+        "0x437f0000": "0x437f0000"
+      },
+      "gp": {},
+      "calls": {}
+    },
+    "0x146e90": {
+      "pes5": "0x146830",
+      "abs": {
+        "0x376800": "0x349a00",
+        "0x376808": "0x349a08",
+        "0x376810": "0x349a10",
+        "0x376818": "0x349a18",
+        "0x376820": "0x349a20",
+        "0x376828": "0x349a28",
+        "0x376830": "0x349a30",
+        "0x376838": "0x349a38",
+        "0x376840": "0x349a40",
+        "0x376848": "0x349a48",
+        "0x376850": "0x349a50",
+        "0x376858": "0x349a58",
+        "0x10000001": "0x10000001",
+        "0x50000001": "0x50000001"
+      },
+      "lui": {
+        "0x370000": "0x350000",
+        "0x8000000": "0x8000000",
+        "0x10000000": "0x10000000",
+        "0x30000000": "0x30000000",
+        "0x50000000": "0x50000000"
+      },
+      "gp": {},
+      "calls": {}
+    },
+    "0x1d4c20": {
+      "pes5": "0x1d4870",
+      "abs": {
+        "0x10001": "0x10001",
+        "0x52ab50": "0x4ebb00",
+        "0x52ab54": "0x4ebb04",
+        "0x52ab58": "0x4ebb08",
+        "0x52ab5c": "0x4ebb0c"
+      },
+      "lui": {
+        "0x10000": "0x10000",
+        "0x530000": "0x4f0000"
+      },
+      "gp": {},
+      "calls": {}
+    },
+    "0x1d2f90": {
+      "pes5": "0x1d2be0",
+      "abs": {
+        "0x10001": "0x10001",
+        "0x3fb060": "0x3be710",
+        "0x3fb0b8": "0x3be768",
+        "0x3fb0bc": "0x3be76c",
+        "0x52ab50": "0x4ebb00",
+        "0x52ab54": "0x4ebb04",
+        "0x52ab58": "0x4ebb08",
+        "0x52ab5c": "0x4ebb0c"
+      },
+      "lui": {
+        "0x3f800000": "0x3f800000"
+      },
+      "gp": {},
+      "calls": {
+        "0x140f40": "0x140900",
+        "0x1d4c20": "0x1d4870"
+      }
+    },
+    "0x146cf0": {
+      "pes5": "0x146690",
+      "abs": {
+        "0x376890": "0x349a90",
+        "0x376894": "0x349a94",
+        "0x376898": "0x349a98",
+        "0x37689c": "0x349a9c",
+        "0x507884": "0x4caf04",
+        "0x507a88": "0x4cb108",
+        "0x507a90": "0x4cb110",
+        "0x507a94": "0x4cb114",
+        "0x507a98": "0x4cb118",
+        "0x50ad80": "0x4ce400",
+        "0x50ae30": "0x4ce4b0",
+        "0x50ae38": "0x4ce4b8",
+        "0x50ae3c": "0x4ce4bc",
+        "0x50ae40": "0x4ce4c0",
+        "0x50d180": "0x4d0800",
+        "0x50ffff": "0x4cffff",
+        "0x2aa9aaab": "0x2aa9aaab",
+        "0x66666667": "0x66666667"
+      },
+      "lui": {
+        "0x370000": "0x350000",
+        "0x510000": "0x4d0000",
+        "0x64020000": "0x64020000"
+      },
+      "gp": {
+        "-32552": "-32564"
+      },
+      "calls": {
+        "0x1454c0": "0x144e60",
+        "0x145d70": "0x145710",
+        "0x147d40": "0x1476e0",
+        "0x147d70": "0x147710",
+        "0x147da0": "0x147740",
+        "0x149530": "0x148db0"
+      }
+    },
+    "0x149530": {
+      "pes5": "0x148db0",
+      "abs": {
+        "0x376800": "0x349a00",
+        "0x376808": "0x349a08",
+        "0x376810": "0x349a10",
+        "0x376818": "0x349a18",
+        "0x376820": "0x349a20",
+        "0x376828": "0x349a28",
+        "0x376830": "0x349a30",
+        "0x376838": "0x349a38",
+        "0x376840": "0x349a40",
+        "0x376848": "0x349a48",
+        "0x376850": "0x349a50",
+        "0x376858": "0x349a58",
+        "0x50ae30": "0x4ce4b0",
+        "0x50ae38": "0x4ce4b8",
+        "0x50ae3c": "0x4ce4bc",
+        "0x50ae40": "0x4ce4c0",
+        "0x50d180": "0x4d0800",
+        "0x50d184": "0x4d0804",
+        "0x50d188": "0x4d0808",
+        "0x50ffff": "0x4cffff",
+        "0x10000001": "0x10000001",
+        "0x50000001": "0x50000001",
+        "0x66666667": "0x66666667"
+      },
+      "lui": {
+        "0x510000": "0x4d0000",
+        "0x64020000": "0x64020000",
+        "0x66660000": "0x66660000"
+      },
+      "gp": {},
+      "calls": {
+        "0x146e90": "0x146830",
+        "0x147d70": "0x147710",
+        "0x14a380": "0x149c00",
+        "0x14a410": "0x149c90"
+      }
+    },
+    "0x145d70": {
+      "pes5": "0x145710",
+      "abs": {
+        "0x376800": "0x349a00",
+        "0x376808": "0x349a08",
+        "0x376810": "0x349a10",
+        "0x376818": "0x349a18",
+        "0x376820": "0x349a20",
+        "0x376828": "0x349a28",
+        "0x376830": "0x349a30",
+        "0x376838": "0x349a38",
+        "0x376840": "0x349a40",
+        "0x376848": "0x349a48",
+        "0x376850": "0x349a50",
+        "0x376858": "0x349a58",
+        "0x507a90": "0x4cb110",
+        "0x507a94": "0x4cb114",
+        "0x507a98": "0x4cb118",
+        "0x10000001": "0x10000001",
+        "0x2aa9aaab": "0x2aa9aaab",
+        "0x50000001": "0x50000001"
+      },
+      "lui": {
+        "0x500000": "0x4d0000",
+        "0x20000000": "0x20000000",
+        "0x2aaa0000": "0x2aaa0000"
+      },
+      "gp": {},
+      "calls": {
+        "0x146e90": "0x146830",
+        "0x147d40": "0x1476e0"
+      }
+    },
+    "0x1454c0": {
+      "pes5": "0x144e60",
+      "abs": {
+        "0x507884": "0x4caf04",
+        "0x507a88": "0x4cb108"
+      },
+      "lui": {
+        "0x500000": "0x4d0000"
+      },
+      "gp": {
+        "-32552": "-32564"
+      },
+      "calls": {
+        "0x12ad50": "0x12a700",
+        "0x12ade0": "0x12a790"
+      }
+    },
+    "0x143ea0": {
+      "pes5": "0x143840",
+      "abs": {
+        "0x376890": "0x349a90",
+        "0x376894": "0x349a94",
+        "0x376898": "0x349a98",
+        "0x37689c": "0x349a9c",
+        "0x4fdfa0": "0x4c1620",
+        "0x4fdfb0": "0x4c1630",
+        "0x4fdfb1": "0x4c1631",
+        "0x4fdfb6": "0x4c1636",
+        "0x4fdfbd": "0x4c163d",
+        "0x500ec0": "0x4c4540",
+        "0x50ad80": "0x4ce400",
+        "0x50ae30": "0x4ce4b0",
+        "0x50ae3c": "0x4ce4bc",
+        "0x50ae40": "0x4ce4c0",
+        "0x1400001a": "0x1400001a",
+        "0x1400001c": "0x1400001c",
+        "0x14000028": "0x14000028",
+        "0x7ffefff0": "0x7ffefff0"
+      },
+      "lui": {
+        "0x500000": "0x4c0000",
+        "0x4000000": "0x4000000",
+        "0x14000000": "0x14000000",
+        "0x6c090000": "0x6c090000"
+      },
+      "gp": {
+        "-32560": "-32572",
+        "-23412": "-24052",
+        "-23392": "-24032",
+        "-23376": "-24016"
+      },
+      "calls": {
+        "0x144920": "0x1442c0",
+        "0x146ce0": "0x146680",
+        "0x146cf0": "0x146690",
+        "0x149a80": "0x149300",
+        "0x149c20": "0x1494a0"
+      }
+    },
+    "0x1435b0": {
+      "pes5": "0x142f50",
+      "abs": {
+        "0x376750": "0x349950",
+        "0x376760": "0x349960",
+        "0x3fbb60": "0x3bf1e0",
+        "0x4fdda0": "0x4c1420",
+        "0x4fdf04": "0x4c1584",
+        "0x4fdf10": "0x4c1590",
+        "0x4fdf60": "0x4c15e0",
+        "0x4fdf70": "0x4c15f0",
+        "0x4fdf90": "0x4c1610",
+        "0x4fdfa0": "0x4c1620",
+        "0x4fdfb0": "0x4c1630",
+        "0x4fdfb1": "0x4c1631",
+        "0x4fdfb6": "0x4c1636",
+        "0x4fdfbc": "0x4c163c",
+        "0x4fdfbd": "0x4c163d",
+        "0x4fdfc0": "0x4c1640",
+        "0x500ec0": "0x4c4540",
+        "0x1000000": "0x1000000",
+        "0x1000008": "0x1000008",
+        "0x100000c": "0x100000c",
+        "0x1000101": "0x1000101",
+        "0x1000104": "0x1000104",
+        "0xfffd000": "0xfffd000",
+        "0x10000002": "0x10000002",
+        "0x10000004": "0x10000004",
+        "0x1000000c": "0x1000000c",
+        "0x1000d080": "0x1000d080",
+        "0x1000e010": "0x1000e010",
+        "0x14000012": "0x14000012",
+        "0x14000014": "0x14000014",
+        "0x14000016": "0x14000016",
+        "0x1400001a": "0x1400001a",
+        "0x1400001c": "0x1400001c",
+        "0x14000026": "0x14000026",
+        "0x14000028": "0x14000028",
+        "0x1400002a": "0x1400002a",
+        "0x30000003": "0x30000003",
+        "0x30000004": "0x30000004",
+        "0x50000004": "0x50000004",
+        "0x6c0301fd": "0x6c0301fd",
+        "0x6c0303fd": "0x6c0303fd",
+        "0x7ffefff0": "0x7ffefff0",
+        "0xc0bfc0c0": "0xc0bfc0c0"
+      },
+      "lui": {
+        "0x370000": "0x350000",
+        "0x500000": "0x4c0000",
+        "0x1000000": "0x1000000",
+        "0x4000000": "0x4000000",
+        "0x10000000": "0x10000000",
+        "0x10010000": "0x10010000",
+        "0x14000000": "0x14000000",
+        "0x20000000": "0x20000000",
+        "0x6c010000": "0x6c010000",
+        "0x6c030000": "0x6c030000",
+        "0x6c040000": "0x6c040000",
+        "0x6c050000": "0x6c050000",
+        "0x6c0d0000": "0x6c0d0000",
+        "0x70000000": "0x70000000",
+        "0x7c000000": "0x7c000000",
+        "0x90000000": "0x90000000",
+        "0xc0c00000": "0xc0c00000"
+      },
+      "gp": {
+        "-32560": "-32572",
+        "-32556": "-32568",
+        "-23428": "-24068",
+        "-23416": "-24056",
+        "-23412": "-24052",
+        "-23400": "-24040",
+        "-23396": "-24036",
+        "-23392": "-24032",
+        "-23380": "-24020",
+        "-23376": "-24016"
+      },
+      "calls": {
+        "0x1024c8": "0x102518",
+        "0x132990": "0x132400",
+        "0x1398b0": "0x139350",
+        "0x141c50": "0x141610",
+        "0x142040": "0x141a00",
+        "0x143280": "0x142c20",
+        "0x143290": "0x142c30",
+        "0x143c10": "0x1435b0",
+        "0x143c20": "0x1435c0",
+        "0x143c30": "0x1435d0",
+        "0x143d30": "0x1436d0",
+        "0x143ea0": "0x143840",
+        "0x144090": "0x143a30",
+        "0x1440b0": "0x143a50",
+        "0x1440c0": "0x143a60",
+        "0x1440e0": "0x143a80",
+        "0x1447b0": "0x144150",
+        "0x144920": "0x1442c0"
+      }
+    },
+    "0x208210": {
+      "pes5": "0x207120",
+      "abs": {},
+      "gp": {
+        "-32420": "-32428"
+      },
+      "calls": {},
+      "text": [
+        [
+          "+ 18468u",
+          "+ 18460u"
+        ],
+        [
+          "205 * 4",
+          "160 * 4"
+        ],
+        [
+          "if (++i == 205)",
+          "if (++i == 160)"
+        ],
+        [
+          "slt(205, 205)",
+          "slt(160, 160)"
+        ]
+      ]
+    },
+    "0x1424e0": {
+      "pes5": "0x141ea0",
+      "abs": {
+        "0x4fdd40": "0x4c13c0",
+        "0x4fdd44": "0x4c13c4",
+        "0x4fdd48": "0x4c13c8",
+        "0x4fdd4c": "0x4c13cc",
+        "0xfffd000": "0xfffd000",
+        "0x1000d000": "0x1000d000",
+        "0x1000d010": "0x1000d010",
+        "0x1000d020": "0x1000d020",
+        "0x1000d080": "0x1000d080",
+        "0x1000e010": "0x1000e010",
+        "0x70002000": "0x70002000",
+        "0x70002010": "0x70002010"
+      },
+      "lui": {
+        "0x500000": "0x4c0000",
+        "0x10000000": "0x10000000",
+        "0x10010000": "0x10010000",
+        "0x20000000": "0x20000000",
+        "0x70000000": "0x70000000"
+      },
+      "gp": {
+        "-23412": "-24052"
+      },
+      "calls": {
+        "0x1024c8": "0x102518",
+        "0x1055e0": "0x105620"
+      },
+      "text": [
+        [
+          "LD(s32, R(3) - 8892)",
+          "LD(s32, R(3) + 5060)"
+        ],
+        [
+          "LD(s32, R(5) - 8888)",
+          "LD(s32, R(5) + 5064)"
+        ],
+        [
+          "LD(s32, R(4) - 8888)",
+          "LD(s32, R(4) + 5064)"
+        ],
+        [
+          "LD(s32, R(3) - 8884)",
+          "LD(s32, R(3) + 5068)"
+        ],
+        [
+          "& 0x1FFFFF0u",
+          "& (0x2000000u - 16)"
+        ],
+        [
+          "& 0x1FFFFFCu",
+          "& (0x2000000u - 4)"
+        ]
+      ]
+    }
+  },
+  "split": {
+    "_doc": "split.c (draw preparation on two cores): PES5 twins of the PES6 loops 0x27AB50 (animation) and 0x17C0F0 (skeletons), of the serial 0x151D80 and of the temporary 0x3FB788; PES5 has no 0xCB5280 (the VU0 block of 0x93FE50 is new in PES6). edits rewrite the PES6 constants of split.c. The last edit leaves v0 out of split_check's register comparison for the animation loop (state 03 reported a harmless r2 difference with identical RAM).",
+    "loops": {
+      "0x27D550": [
+        0,
+        "0x27D5A0",
+        "0x27D6B0"
+      ],
+      "0x17B920": [
+        1,
+        "0x17B960",
+        "0x17BA18"
+      ]
+    },
+    "serial": [
+      "0x151600"
+    ],
+    "temp": {
+      "base": 3932160,
+      "offsets": [
+        -4600,
+        -4596
+      ],
+      "page": "0x3BE000"
+    },
+    "edits": [
+      [
+        "PRIV_AT[2] = {0x3FB788u, 0xCB5280u}, PRIV_SIZE[2] = {8, 32}",
+        "PRIV_AT[2] = {0x3BEE08u, 0x3BEE08u}, PRIV_SIZE[2] = {8, 8}"
+      ],
+      [
+        "rd32(ram, 0x58E5B0u + n * 576 + 4)",
+        "rd32(ram, 0x558EE0u + n * 656 + 4)"
+      ],
+      [
+        "base[0] = 0x58E5B0u + n * 576",
+        "base[0] = 0x558EE0u + n * 656"
+      ],
+      [
+        "rd32(ram, 0x58E5B4u + i * 576)",
+        "rd32(ram, 0x558EE4u + i * 656)"
+      ],
+      [
+        "for (u32 k = 0; k < 4; k++)\n            for (u32 p = rd32(ram, 0x510FF0u + k * 4)",
+        "for (u32 k = 0; k < 3; k++)\n            for (u32 p = rd32(ram, 0x4D4670u + k * 4)"
+      ],
+      [
+        "        int k = live_regs[i];\n",
+        "        int k = live_regs[i];\n        if (k == 2 && loop == 0) continue;   /* PES5: v0 after 0x27D550 is dead (its caller reloads it at once); the worker's last iterations may not set it */\n"
+      ]
+    ]
+  },
+  "transition_hot": {
+    "_doc": "Functions the fast-forward steps of the match transitions run (0xA22A00/0xA24A10 loops, e.g. the black fade when the corner taker changes; not every frame, so not in boot_hot): live-mac LIVE_PROFILE over the 243 steps of state 01 + presses, frames 14086-14088, at least one call per step and 20 ms. Appended to boot_hot's rank: their units are -O2 instead of -Os.",
+    "functions": [
+      "bb9120 186700 186990 12abd0 103e10 beaa50 bb8110 8e9a30 8f0950 94ec70 be9fb0 acf830"
+    ]
+  },
+  "boot_hot": {
+    "_doc": "EE functions pes5boot runs every match frame (resident and game.ovl), most called first: calls counted with tools/boot.py BOOT_PROFILE (-finstrument-functions) over frames 2301-2320 of the vanilla match (BOOT_FAST_FPU=1, no presses after frame 2040), at least one call per frame. They are recomp.HOT_RANK in boot: grouped into the first units of each module, EE_HOT (.text.hot), -O2 (the rest -Os) and linked first (link.txt), as pes6-vita BOOT_HOT and its live hot set.",
+    "functions": [
+      "103df8 1419f0 103c08 141a50 1cd3b0 102518 a0eaf0 9c5dd0 9c5e60 142f50 101df0 9c5f00 181980 11ca78 1053e0 1053c0",
+      "12a790 12a700 2cd500 103e88 1304c0 12b8a0 2894a0 152950 152720 152630 9532c0 103e98 1210a0 139350 12b830 12b990",
+      "133b90 bb6f20 1338b0 146690 103938 141a00 101ee8 103dd0 9a1090 9c6240 148c70 129610 141610 103c98 28c9e0 1cd630",
+      "103300 102278 1419e0 103338 1eae30 1c44f8 133670 1539f0 1034f0 1ef350 103c70 10f4b0 c69c30 10f460 b229e0 144220",
+      "143e00 143df0 143aa0 142ef0 142b10 142b00 1ef2b0 1eedc0 144e60 27d130 180db0 103f28 c699f0 12b8d0 12b120 1052a0",
+      "1ee8b0 1ecac0 144ba0 1449f0 1449c0 144640 105290 105230 1040f0 c698f0 103c50 103530 121020 1022e0 101f48 1038a0",
+      "1037e0 1037c8 103798 103740 129510 c69b40 c698b0 a418a0 2baaa0 1ee7f0 1ee040 1ec100 178e08 178df0 178d60 178d00",
+      "15ead0 15ea48 153ba0 153b60 153b20 153ae0 149c90 149c00 103cd8 1bb9f0 142ae0 967de0 143e10 142080 141ff0 141ea0",
+      "141d90 141ce0 141ab0 139710 133d70 133d40 9a1e00 98c250 1bba10 141630 121130 120fd0 103498 103390 103328 967e60",
+      "c56900 1e59c0 153c70 147740 147710 1476e0 145d60 138680 103588 207220 1334b0 c0da00 af8b40 9c6650 944840 207fd0",
+      "1e5ad0 1e5a60 1e5a10 1b0ef0 1b0d70 1812a0 1496c0 149690 1459e0 145970 142c50 1429e0 1386e0 9a1d70 c69a60 c568d0",
+      "c56880 c56860 af97b0 a25550 98cae0 938ce0 1edf60 181840 142db0 1421d0 1295d0 206ae0 181a60 15f2a8 140d20 a4f2e0",
+      "9a1ce0 9a1c40 28b990 15f240 1494a0 149300 1476b0 147680 105330 105310 1de410 142870 1409c0 c6b200 1c5d68 143ba0",
+      "132470 132450 132430 132410 1323f0 1323e0 1ebe40 17d970 141620 2aef20 c69af0 c565d0 b50f70 93a510 153c40 153c10",
+      "153be0 140d50 138970 98c170 130f20 933f80 144e50 144e40 b22a20 151600 151840 151820 95e010 141020 103508 1317b0",
+      "175c50 175c38 159700 1596f8 142050 141240 140e30 1409b0 1334d0 1334a0 133330 9a1880 c0de70 2e9360 141780 103920",
+      "1ad880 1315d0 1314b0 131160 130f60 130f50 130f40 1303e0 12ff50 12fde0 9a1280 911410 1ef5e0 1ee2e0 182cb0 181360",
+      "162550 162538 142860 1419a0 129590 3149c0 c6b5d0 2eaaa0 1e1490 1d8750 185c10 185be0 1819a0 17c3c0 162588 162580",
+      "1442c0 143d70 143a80 1427b0 141730 141650 141640 1415f0 141550 141490 141420 133300 133140 132fd0 132cc0 132c80",
+      "1329d0 132690 132550 132490 1297b0 129480 1ef820 c699b0 c69970 27d7a0 1ee1e0 1d7590 1d4430 1d31b0 1d2eb0 1d2be0",
+      "1d1c80 1bd390 1bd340 1bd330 1bd320 1bc480 1a8840 1a7f70 1a1980 180f00 17baf0 1634f8 154a60 153ed0 142270 142190",
+      "132140 131f70 207120 1a3f30 27c5b0 179ed0 146640 138cc0 138c40 138bc0 105dd8 105d30 1036e8 103520 c12600 9c61c0",
+      "9b0ad0 90fc00 2e90f0 1f4ff0 1e1530 1df000 1de820 1de300 1d7730 1d67c0 179a60 16d248 141600 138e50 295de0 c3c3a0",
+      "c3ba70 c3b730 a4f750 a0efe0 98d6e0 98c850 98c2b0 97edf0 9613f0 9545a0 93cca0 c2a260 1ef630 1ec710 1ec680 1ec550",
+      "1e5090 1e4b10 162ce8 162cb0 153660 1418a0 1417d0 103f00 103048 953250 131980 9a1ab0 c5f830 9a24d0 911ee0 2e96e0",
+      "2e9310 2e9070 2c7570 2c7100 1f4f50 1f4ef0 1ee510 1ed6f0 1eadd0 1894f0 1812e0 17d940 1796d8 1780a0 1753f0 172538",
+      "171c08 16ddb0 169538 169508 169470 1693f0 1652d0 165298 161d28 1596e0 1596c8 14a320 144e20 144560 141850 105c98",
+      "105bf0 105620 953310 967e70 c564a0 c35660 c2a5c0 2c5ca0 27d550 1ee080 1ed750 1e57f0 1e5070 1d83a0 1d8240 1d63a0",
+      "1c4340 1bbb00 17af30 176f18 176ec8 176b58 176af8 176aa8 153690 153670 103fa0 1011e0 99f0c0 972870 970360 298b50",
+      "98c660 998720 9720c0 970c00 95d2c0 95cd50 9af0b0 298350 131600 1ef8f0 1eba00 1eb660 c74600 c74570 c744b0 c738f0",
+      "c6b730 c60b80 c606f0 c60460 c60150 c5fef0 c5f9d0 c5ebe0 c56870 c56840 c567c0 c56570 c2a4e0 c0dd10 b56db0 b50f90",
+      "a0d910 9b4380 9b1af0 952f80 952e70 946fa0 946d00 933aa0 900fe0 2fbdc0 2eef10 2ee970 2eaad0 2eaa80 2ea2e0 2ea1d0",
+      "2e9950 2e90d0 2c44e0 2c4460 2c4410 29a850 2981a0 295e60 27ac30 272f30 254e10 20f850 20e4f0 20d950 207fc0 1edff0",
+      "1ec020 1e6470 1e59e0 1e4b20 1decd0 1dbc30 1ce910 1ce8c0 1ce7e0 1ce700 1ce6b0 1ce420 1bc780 1b9db0 1b9ca0 1b9c90",
+      "1b9c80 1b2b10 1a35f0 1a3520 1a3510 1a34f0 1a2b20 194010 187fb0 1813a0 181320 180d70 17f530 17e4d0 17b920 177cc0",
+      "177c70 1779a8 177948 172798 16eb98 16e3c0 16e2f8 16e190 16d5b0 16c978 16aae0 16aa80 1637a8 163780 163700 1636d8",
+      "1630d0 162568 15f6f0 15f6e0 15f228 15f188 15ea10 158170 153680 151970 151940 144570 141910 141750 141740 13fec0",
+      "13feb0 13dc80 12a100 11ce78 11c5f8 118c28 111fb0 106268 105410 1052e0 1052c0 1052b0 1043e8 103d20 103118 9c5f40",
+      "c7c5b0 c7c5a0 c75d90 c75c60 c73740 c72af0 c71820 c71280 c70e80 c70db0 c70ba0 c6c9e0 c6c1a0 c6b960 c6b580 c6b3f0",
+      "c6b0e0 c69930 c68790 c67c90 c67c60 c67640 c66400 c66290 c66140 c654d0 c65170 c64e10 c64790 c64720 c645a0 c63de0",
+      "c63ab0 c63970 c634b0 c61ea0 c61d30 c5fbf0 c5eaa0 c5d8e0 c5d7a0 c5d200 c5d030 c5c890 c5c4b0 c5bcb0 c5ba90 c5b660",
+      "c5b490 c58290 c581a0 c56770 c56750 c564f0 c56420 c563c0 c56250 c561f0 c561b0 c49630 c49420 c38960 c387e0 c37890",
+      "c35790 c354f0 c353d0 c2aa30 c2a8d0 c2a710 c2a230 c2a1e0 c2a0f0 c2a020 c29fb0 c29f60 c29f10 c29e40 c29e10 c1bcc0",
+      "c0df70 c0df40 c0d770 c0d6b0 c07980 bef3e0 bdd6e0 baefc0 b56100 b55970 b55760 b54b00 b544e0 b54330 b50fb0 b50ca0",
+      "b50ab0 b509b0 b50900 b50850 b50770 b506b0 b50610 b505c0 b50590 b50530 b504d0 b50490 b50340 b50190 b4ffd0 b4fed0",
+      "b4fe30 b4fd20 b4fcd0 b4fad0 b4faa0 b4fa50 b4f920 b4f880 b4f830 b4f800 b4f770 b4f730 b4f700 b4f670 b4f630 b4f600",
+      "b4f450 b4f330 b4f280 b4eea0 b4ee70 b4ee40 b4ed10 b4e930 b4e860 b4e820 b4e7d0 b4e4e0 b4e280 b22be0 af9aa0 a26d60",
+      "9c9800 9c6640 9c4be0 9c23e0 9c1e20 9c1160 9c0c00 9bda20 9bc070 9b7d40 9b4070 9b3f80 9b3e90 9b3dc0 9b38f0 9b38e0",
+      "9b1800 9b0bb0 9b0510 9b0230 9af4a0 9aee00 9a7a30 9a7a20 9a79d0 9a4660 971670 95ab70 9593b0 955990 955300 954ea0",
+      "953360 944660 8faef0 337e90 334650 32cf70 32b180 3218a0 321400 31f8c0 3197e0 319190 318c30 314260 309200 308f90",
+      "307470 304d50 303290 2fcb00 2fcae0 2fc980 2fc8f0 2fc880 2fc840 2fc800 2fc7a0 2f6a20 2f6420 2f6290 2f6200 2f55f0",
+      "2f4540 2f4510 2f44d0 2f44b0 2f4460 2f4020 2f3eb0 2f3e30 2f3d20 2f38c0 2f3610 2f3480 2f32c0 2f2f60 2f2e30 2f29a0",
+      "2f27c0 2f25f0 2f23e0 2f22d0 2f2070 2f1e70 2f1be0 2f1920 2f1660 2f13e0 2f11e0 2f0f60 2f0d30 2f0af0 2f08a0 2f06d0",
+      "2f0470 2f0100 2f0090 2effc0 2efd50 2efc70 2efaf0 2ef9a0 2ef840 2ef6e0 2eee30 2eebb0 2ee9d0 2ee690 2ede70 2ec8b0",
+      "2ec870 2eb4c0 2e7550 2c76a0 2c7050 2c43d0 2c43b0 2c4380 2be410 2be0b0 2b9fc0 2b9fb0 2b99a0 2b9630 29f880 28c930",
+      "28adf0 289240 286fc0 27ff40 27fae0 27d4b0 27d410 27d2a0 27ce80 27c180 27b970 27b620 27b030 27ace0 272a00 272570",
+      "272360 2713f0 271050 26f4c0 26f110 26d500 26cd10 26c820 254bc0 254b40 253920 2531f0 252860 252410 2521e0 251e80",
+      "251440 2509d0 250710 2504f0 24f220 24ef30 24eb90 24e1b0 24da00 239290 238fb0 21f970 21f870 21f6c0 211fd0 2107d0",
+      "20f8e0 20f7c0 20bd60 20bcc0 20b940 20b8e0 206c10 203c40 1febf0 1fe950 1fc940 1f7360 1f3ee0 1ebe00 1ebbe0 1ebbd0",
+      "1ebbc0 1ebbb0 1ead30 1e4b60 1e4ab0 1daca0 1da9e0 1da920 1d78d0 1ce880 1ce840 1ce820 1cd810 1cd7b0 1cd6f0 1bf900",
+      "1bd620 1bd460 1bcd40 1bcc50 1bcb80 1bc340 1bc300 1bb390 1b9700 1b4070 1b3c40 1b3980 1ad8d0 1a7f20 1a4b20 1a4b10",
+      "1a36a0 1a3690 1a3650 1a35d0 1a3580 1a22f0 1a1e30 1a1c60 1a1ab0 1a1a30 1a1990 1a16b0 19d960 19d010 190690 18fdf0",
+      "18ebc0 18e9f0 18e7f0 18d980 18d530 18d4a0 18d230 18cd20 18cc40 18cad0 18bb40 18bb30 18ba80 18a750 18a6c0 18a1c0",
+      "18a140 1893f0 189270 188e40 188bf0 188b30 188a00 1888f0 1886d0 187a30 186430 186390 1856d0 1856a0 185090 185010",
+      "184ea0 184e50 184d10 184c30 184ab0 183850 181d30 181c70 181c40 181c10 181ba0 181780 181380 181080 181010 180eb0",
+      "180b80 17f8f0 17f7b0 17f590 17f4b0 17de20 17bae0 17ab40 17aa30 179c00 179bb0 1798b0 179898 179868 179838 178988",
+      "175bb8 175ba0 1755b0 171ba8 16d5b8 168db8 1669f8 1669d0 1622d8 1622a8 162060 161c78 1616b8 161168 160cb8 1606a0",
+      "1600f0 160050 160038 15ff10 15e860 15e7d0 15e7a8 15e780 15de00 15dde0 15ddc0 15dc08 15dbe0 15dbc8 15dbb0 15d258",
+      "15d230 158860 158710 157e98 157e88 157de0 155540 155300 154d50 153de0 153dc0 1539a0 1536a0 153550 151c20 151aa0",
+      "151720 14dd60 14a2b0 149dd0 147d70 147860 1469f0 1469c0 145c30 145690 144d20 1444f0 144430 144200 142540 142420",
+      "1423e0 141960 1418e0 141820 1417c0 1417b0 141720 141560 13fee0 13f260 13ed70 13e970 13dcd0 13dca0 13d880 13b8e0",
+      "13b2b0 13b280 13b120 13ad40 13ab70 13a910 139c80 139940 1398e0 139030 12a080 129ac0 129a80 129860 129820 129800",
+      "129780 129550 1294b0 120f10 120eb0 120e40 120cb0 120a70 1207e0 11fcd0 11cea8 11ce60 118fd8 118888 111f38 105f50",
+      "105110 1050d0 1050b0 104210 104048 103ed0 103e58 103258 103240 1031b0 1030a0 103028"
+    ]
+  },
+  "boot_spin": {
+    "_doc": "Frame limiter 0x13DCD0 (PES6 0x13E310), end of the main loop: three busy-waits on the vblank counter (read by 0x14A320, one line). EE_SPIN (pes6-vita runtime/kernel.h) adds at once the whole turns left before the next tick: same clock and same tick. Backward branch -> [loop condition, lines per turn], checked against the translation.",
+    "branches": {
+      "0x13DFE0": [
+        "R(16) == R(2)",
+        7
+      ],
+      "0x13E008": [
+        "R(2) != 0u",
+        9
+      ],
+      "0x13E038": [
+        "R(2) != 0u",
+        9
+      ]
+    },
+    "calls": {
+      "f_0014a320(c)": 1
+    }
+  }
+}
